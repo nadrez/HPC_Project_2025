@@ -1,0 +1,8 @@
+Error: N=500 must be divisible by sqrt(size=64) = 8 
+--------------------------------------------------------------------------
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-compute-7-2-1121284@1,7]
+   Exit code:    1
+--------------------------------------------------------------------------

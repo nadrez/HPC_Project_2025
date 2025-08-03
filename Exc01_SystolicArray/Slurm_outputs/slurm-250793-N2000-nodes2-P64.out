@@ -1,0 +1,3 @@
+Result correct: MPI result matches sequential output.
+multiplication completed for N = 2000 and P = 64
+Execution time: 0.712948 seconds
